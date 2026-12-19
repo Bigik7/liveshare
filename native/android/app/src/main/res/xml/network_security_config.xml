@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Cleartext is on so a phone can reach a LiveShare server at http://192.168.x.x:43123.
+  A public server should be https. Tighten this file when you have a hostname.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>
